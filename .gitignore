@@ -1,34 +1,22 @@
-# Binaries for programs and plugins
+# Binaries
 *.exe
 *.exe~
 *.dll
 *.so
 *.dylib
-
-# Test binary, built with "go test -c"
 *.test
-
-# Output of the go coverage tool, specifically when used with LiteIDE
 *.out
+portscan
 
-# Dependency directories (remove the comment below to include it)
-# vendor/
-
-# Go workspace file
+# Go workspace
 go.work
+
+# Build
 tmp/
 
-# IDE specific files
+# IDE
 .vscode
 .idea
 
-# .env file
-.env
-
-# Project build
-main
-*templ.go
-
-# OS X generated file
+# OS
 .DS_Store
-
