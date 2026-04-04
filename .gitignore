@@ -17,6 +17,7 @@ tmp/
 # IDE
 .vscode
 .idea
-
+scanner
+api
 # OS
 .DS_Store
